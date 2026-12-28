@@ -87,7 +87,7 @@ class MultiProcess
      * @param string|null $name
      * @return $this
      */
-    public function add($pendingProcess, string $name = null): self
+    public function add($pendingProcess, ?string $name = null): self
     {
         if (is_string($pendingProcess)) {
             $pendingProcess = Process::fromShellCommandline($pendingProcess);
@@ -147,7 +147,7 @@ class MultiProcess
      * @param string|null $name
      * @return void
      */
-    protected function startOneProcess($pendingProcess, string $name = null): void
+    protected function startOneProcess($pendingProcess, ?string $name = null): void
     {
         $process = $pendingProcess;
         $startCallback = null;
